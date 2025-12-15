@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<title>最初のページ</title>
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css')}}">
+</head>
+<body>
+	<h1>こんにちは</h1>
+	<p>{{username}}のページです</p>
+	<p>
+	{%for x in tasks%}
+	{{x}}しましょう。
+	{%endfor%}
+	</p>
+</body>
+</html>
